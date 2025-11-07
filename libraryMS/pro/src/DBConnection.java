@@ -10,7 +10,7 @@ public class DBConnection {
             conn = DriverManager.getConnection(
                 "jdbc:mysql://localhost:3306/library_db",
                 "root",
-                "Tg87@smhrt"   // <-- change this
+                "1234"   // <-- change this
             );
             System.out.println(" Connected to Database");
         } catch (Exception e) {
@@ -20,3 +20,4 @@ public class DBConnection {
         return conn;
     }
 }
+
